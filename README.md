@@ -3,7 +3,7 @@
 A configurable, stage-based tracker for SAP S/4HANA specification documents, where
 **nothing is hard-coded**.
 
-> **Note:** Built at Bristlecone for client GROWMARK. The code and tracker data belong to
+> **Note:** Built at Bristlecone for client US Agribusiness. The code and tracker data belong to
 > the company and the client, so this repository describes the project only.
 
 ---
